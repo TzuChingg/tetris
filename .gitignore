@@ -1,0 +1,12 @@
+# 忽略 Python 虛擬環境相關資料夾與檔案
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# 忽略編譯產生的快取
+__pycache__/
+*.pyc
+
+# 忽略備份資料夾 (如果你不想上傳 backup)
+backup/
