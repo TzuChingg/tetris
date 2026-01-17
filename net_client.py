@@ -2,8 +2,7 @@ import socketio
 import threading
 
 class NetClient:
-    # def __init__(self, url='http://localhost:5000'):
-    def __init__(self, url='https://tetris-service.zeabur.app/'):
+    def __init__(self, url='http://localhost:5000'):
         self.sio = socketio.Client()
         self.url = url
         self.incoming = []

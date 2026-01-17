@@ -3,6 +3,9 @@ Lib/
 Scripts/
 Include/
 pyvenv.cfg
+build
+dist
+tetris_online.spec
 
 # 忽略編譯產生的快取
 __pycache__/
